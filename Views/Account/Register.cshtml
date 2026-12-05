@@ -1,0 +1,5 @@
+﻿@model CampusCapstone.Controllers.RegisterVm
+@{ViewData["Title"]="Тіркелу";}
+<div class="auth-wrap"><div class="auth-card"><div class="auth-logo">C</div><div class="eyebrow">CAMPUS QA · ЖАҢА АККАУНТ</div><h1>Тіркелу</h1><p>Тіркелгеннен кейін Student рөлі автоматты беріледі.</p><form method="post"><div asp-validation-summary="ModelOnly" class="validation"></div><label asp-for="Name">Аты-жөні</label><input asp-for="Name" class="form-control"/><span asp-validation-for="Name" class="validation"></span><label asp-for="Email">Электрондық пошта</label><input asp-for="Email" class="form-control"/><span asp-validation-for="Email" class="validation"></span><label asp-for="Password">Құпиясөз (кемі 8 таңба)</label><input asp-for="Password" class="form-control"/><span asp-validation-for="Password" class="validation"></span><label asp-for="Confirm">Құпиясөзді қайталаңыз</label><input asp-for="Confirm" class="form-control"/><span asp-validation-for="Confirm" class="validation"></span><button class="btn btn-primary full">Аккаунт ашу →</button></form><div class="auth-foot">Аккаунтыңыз бар ма? <a asp-action="Login">Кіру</a></div></div></div>
+
+

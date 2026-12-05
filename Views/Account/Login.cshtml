@@ -1,0 +1,5 @@
+﻿@model CampusCapstone.Controllers.LoginVm
+@{ViewData["Title"]="Кіру";}
+<div class="auth-wrap"><div class="auth-card"><div class="auth-logo">C</div><div class="eyebrow">CAMPUS QA · ҚОШ КЕЛДІҢІЗ</div><h1>Аккаунтқа кіру</h1><p>Жұмыс кеңістігіңізге кіру үшін деректерді енгізіңіз.</p><form method="post"><div asp-validation-summary="ModelOnly" class="validation"></div><label asp-for="Email">Электрондық пошта</label><input asp-for="Email" class="form-control" placeholder="name@example.com"/><span asp-validation-for="Email" class="validation"></span><label asp-for="Password">Құпиясөз</label><input asp-for="Password" class="form-control"/><span asp-validation-for="Password" class="validation"></span><label class="check-row"><input asp-for="Remember"/> Мені есте сақтау</label><button class="btn btn-primary full">Жүйеге кіру →</button></form><div class="auth-foot">Аккаунтыңыз жоқ па? <a asp-action="Register">Тіркелу</a></div></div></div>
+
+

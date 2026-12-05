@@ -1,0 +1,3 @@
+﻿@model CampusCapstone.Models.Student
+@{ViewData["Title"]="Студентті жою";}
+<div class="page-heading"><div><div class="eyebrow">ӘРЕКЕТТІ РАСТАУ</div><h1>Студентті жою</h1><p>Бұл әрекетті кері қайтару мүмкін емес.</p></div></div><div class="panel confirm-panel"><div class="stat-icon orange">!</div><h2>@Model.FullName</h2><p>@Model.Email · @Model.Specialty</p><form asp-action="Delete" method="post"><input type="hidden" asp-for="Id"/><a asp-action="Index" class="btn btn-quiet">Болдырмау</a> <button class="btn btn-danger">Жоюды растау</button></form></div>

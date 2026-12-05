@@ -1,0 +1,3 @@
+﻿using Microsoft.AspNetCore.Mvc;using Microsoft.EntityFrameworkCore;using CampusCapstone.Data;
+namespace CampusCapstone.Controllers;
+public class HomeController(AppDbContext db):Controller{public async Task<IActionResult> Index(){if(!User.Identity?.IsAuthenticated??true)return RedirectToAction("Login","Account");ViewBag.Students=await db.Students.CountAsync();ViewBag.Users=await db.Users.CountAsync();ViewBag.Runs=await db.TestRuns.CountAsync();ViewBag.Passed=await db.TestRuns.CountAsync(x=>x.Status=="PASS");ViewBag.Errors=await db.TestRuns.CountAsync(x=>x.Status=="FAIL");ViewBag.Activities=await db.Activities.OrderByDescending(x=>x.At).Take(6).ToListAsync();return View();}public IActionResult Error()=>View();}

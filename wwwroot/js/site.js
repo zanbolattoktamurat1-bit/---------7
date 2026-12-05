@@ -1,0 +1,1 @@
+﻿document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form').forEach(form=>{if(form.querySelector('button.btn-primary')&&form.action.includes('Delete'))form.addEventListener('submit',e=>{if(!confirm('Осы жазбаны жоюды растайсыз ба?'))e.preventDefault()})})});
